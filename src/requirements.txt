@@ -1,14 +1,16 @@
 # Core
 openai>=1.0.0
 
-# LangChain e comunidade
+# LangChain e ecossistema
 langchain>=0.2.0
 langchain-community>=0.2.0
 langchain-openai>=0.1.0
+langchain-huggingface>=0.0.1  # embeddings HuggingFace (novo pacote)
 
 # Vetor e embeddings
 faiss-cpu>=1.7.4
 tiktoken>=0.7.0
+sentence-transformers>=2.2.2  # modelos HuggingFace
 
 # Leitura de documentos
 pypdf>=4.0.0
